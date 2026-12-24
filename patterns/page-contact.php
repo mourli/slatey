@@ -15,7 +15,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Street, city, postcode</p>
+<p>Slatey Solar<br>100 Example Street, Sampletown</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -25,7 +25,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>+00 00000 00000<br>hello@example.com</p>
+<p><a href="tel:+12025550142">+1 202 555 0142</a><br><a href="mailto:hello@slateysolar.example">hello@slateysolar.example</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -41,5 +41,5 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph -->
-<p>Add your form block or form shortcode here.</p>
+<p>Call or email us to arrange a site assessment.</p>
 <!-- /wp:paragraph -->

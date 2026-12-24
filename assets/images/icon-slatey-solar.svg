@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="slatey-solar-icon-title">
+  <title id="slatey-solar-icon-title">Slatey Solar icon</title>
+  <defs>
+    <clipPath id="panel-clip">
+      <path d="M108 366L182 206H376L302 366H108Z"/>
+    </clipPath>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0b1220"/>
+  <circle cx="322" cy="170" r="64" fill="#1d4ed8"/>
+  <path d="M108 366L182 206H376L302 366H108Z" fill="#ffffff"/>
+  <path d="M246.7 206L172.7 366M311.3 206L237.3 366M140 286H344" stroke="#0b1220" stroke-width="14" stroke-linecap="butt" clip-path="url(#panel-clip)"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48" role="img" aria-labelledby="slatey-solar-logo-title">
+  <title id="slatey-solar-logo-title">Slatey Solar</title>
+  <defs>
+    <clipPath id="logo-panel-clip">
+      <path d="M2 30L10 14H31L23 30H2Z"/>
+    </clipPath>
+  </defs>
+  <!-- Emblem: angled slate solar panel with cobalt sun arc -->
+  <g transform="translate(4, 6)">
+    <circle cx="24" cy="11" r="7" fill="#1d4ed8"/>
+    <path d="M2 30L10 14H31L23 30H2Z" fill="#0b1220"/>
+    <path d="M17 14L9 30M24 14L16 30M5 22H28" stroke="#ffffff" stroke-width="1.6" stroke-linecap="butt" clip-path="url(#logo-panel-clip)"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="48" y="29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="22" letter-spacing="-0.02em"><tspan font-weight="700" fill="#0b1220">Slatey</tspan><tspan font-weight="400" fill="#1d4ed8" dx="5">Solar</tspan></text>
+</svg>

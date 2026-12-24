@@ -46,3 +46,8 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+
+# Image originals and spare copies; the theme uses the WebP and SVG versions.
+/assets/images/*.jpg
+/assets/images/client-*.png
+/assets/images/logo-*.png

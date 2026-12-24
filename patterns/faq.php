@@ -12,20 +12,20 @@
 <!-- /wp:heading -->
 
 <!-- wp:details -->
-<details class="wp-block-details"><summary>First question?</summary><!-- wp:paragraph -->
-<p>Write the answer here.</p>
+<details class="wp-block-details"><summary>How do I know if my roof is suitable for solar panels?</summary><!-- wp:paragraph -->
+<p>We review roof orientation, shading, structure, and your electricity usage during a site assessment before recommending a layout.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 
 <!-- wp:details -->
-<details class="wp-block-details"><summary>Second question?</summary><!-- wp:paragraph -->
-<p>Write the answer here.</p>
+<details class="wp-block-details"><summary>Do you service solar systems installed by another provider?</summary><!-- wp:paragraph -->
+<p>Yes. Our maintenance team handles inspections, cleaning, fault diagnostics, and inverter servicing for existing systems.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 
 <!-- wp:details -->
-<details class="wp-block-details"><summary>Third question?</summary><!-- wp:paragraph -->
-<p>Write the answer here.</p>
+<details class="wp-block-details"><summary>Can I add battery storage to a solar installation?</summary><!-- wp:paragraph -->
+<p>Yes. Hybrid inverters and wall-mounted battery storage can be planned into new installations or evaluated as an upgrade.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details --></div>
 <!-- /wp:group -->

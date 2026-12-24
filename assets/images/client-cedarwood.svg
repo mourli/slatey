@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-labelledby="client-cedarwood-title">
+  <title id="client-cedarwood-title">Cedarwood Estates</title>
+  <g fill="#1c1f26">
+    <path d="M32 13L50 28H43V40H21V28H14L32 13ZM28 40V31H36V40H28Z"/>
+    <text x="62" y="29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.01em">CEDARWOOD</text>
+    <text x="62" y="42" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="0.18em" opacity="0.7">ESTATES</text>
+  </g>
+</svg>
