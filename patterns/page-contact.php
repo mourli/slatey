@@ -14,7 +14,7 @@
 <h2 class="wp-block-heading">Office</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"slatey-core/details","args":{"key":"address"}}}}} -->
 <p>Slatey Solar<br>100 Example Street, Sampletown</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
@@ -24,7 +24,7 @@
 <h2 class="wp-block-heading">Phone and email</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"slatey-core/details","args":{"key":"contact"}}}}} -->
 <p><a href="tel:+12025550142">+1 202 555 0142</a><br><a href="mailto:hello@slateysolar.example">hello@slateysolar.example</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
@@ -34,7 +34,7 @@
 <h2 class="wp-block-heading">Hours</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"slatey-core/details","args":{"key":"hours"}}}}} -->
 <p>Monday to Friday, 9 am to 6 pm</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>

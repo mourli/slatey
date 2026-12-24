@@ -2,7 +2,7 @@
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.3.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,6 +15,9 @@ A minimal, reusable block theme for business websites.
 The patterns, header and footer use a fictional company, Slatey Solar, a solar
 installation and maintenance provider. Its clients, address, phone number and
 email are invented. Replace all of them on a real website.
+
+With the Slatey Core plugin active, the footer and Contact page show the details
+from Settings > Business Details instead of the demo ones.
 
 == Using it on a new site ==
 
